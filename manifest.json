@@ -1,0 +1,21 @@
+{
+  "name": "The Eco Predict App",
+  "short_name": "EcoPredict",
+  "description": "Climate Prediction System for Kenya using historical data.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f4f7f6",
+  "theme_color": "#2e7d32",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

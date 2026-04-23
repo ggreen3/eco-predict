@@ -1,0 +1,14 @@
+[
+  { "month": "Jan", "min_temp": 18.87, "mean_temp": 25.47, "max_temp": 32.12, "rainfall": 31.77 },
+  { "month": "Feb", "min_temp": 19.37, "mean_temp": 26.19, "max_temp": 33.06, "rainfall": 24.86 },
+  { "month": "Mar", "min_temp": 20.26, "mean_temp": 26.65, "max_temp": 33.1, "rainfall": 63.52 },
+  { "month": "Apr", "min_temp": 20.57, "mean_temp": 26.05, "max_temp": 31.58, "rainfall": 134.3 },
+  { "month": "May", "min_temp": 19.79, "mean_temp": 25.03, "max_temp": 30.32, "rainfall": 92.56 },
+  { "month": "Jun", "min_temp": 18.62, "mean_temp": 24.01, "max_temp": 29.45, "rainfall": 36.51 },
+  { "month": "Jul", "min_temp": 18.02, "mean_temp": 23.34, "max_temp": 28.71, "rainfall": 31.81 },
+  { "month": "Aug", "min_temp": 18.3, "mean_temp": 23.75, "max_temp": 29.25, "rainfall": 35.09 },
+  { "month": "Sep", "min_temp": 18.49, "mean_temp": 24.49, "max_temp": 30.55, "rainfall": 28.11 },
+  { "month": "Oct", "min_temp": 19.38, "mean_temp": 25.23, "max_temp": 31.13, "rainfall": 77.57 },
+  { "month": "Nov", "min_temp": 19.53, "mean_temp": 25.05, "max_temp": 30.62, "rainfall": 112.51 },
+  { "month": "Dec", "min_temp": 18.95, "mean_temp": 24.91, "max_temp": 30.92, "rainfall": 60.21 }
+]

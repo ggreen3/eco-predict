@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Eco Predict App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2e7d32">
+    <link rel="apple-touch-icon" href="assets/icons/icon-192x192.png">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>The Eco Predict App</h1>
+            <p>Climate Prediction System</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="region-selection">
+            <label for="region-select">Select Region:</label>
+            <select id="region-select">
+                <option value="kenya-national">Kenya (National Average)</option>
+                <option value="nairobi">Nairobi</option>
+                <option value="mombasa">Mombasa</option>
+                <option value="turkana">Turkana (Alert Area)</option>
+                <option value="kisumu">Kisumu</option>
+            </select>
+        </section>
+
+        <section id="dashboard">
+            <div class="card" id="summary-card">
+                <h2>Climate Summary</h2>
+                <div id="summary-content">
+                    <p>Loading data...</p>
+                </div>
+            </div>
+
+            <div class="card" id="alert-card">
+                <h2>Early Warnings & Alerts</h2>
+                <div id="alerts-content">
+                    <p class="no-alerts">No active alerts for this region.</p>
+                </div>
+            </div>
+
+            <div class="card chart-card">
+                <h2>Temperature Trends</h2>
+                <canvas id="tempChart"></canvas>
+            </div>
+
+            <div class="card chart-card">
+                <h2>Rainfall Tracking</h2>
+                <canvas id="rainChart"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Eco Predict App | Data Source: KMD & World Bank</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js')
+                    .then(reg => console.log('Service Worker registered', reg))
+                    .catch(err => console.log('Service Worker registration failed', err));
+            });
+        }
+    </script>
+</body>
+</html>
